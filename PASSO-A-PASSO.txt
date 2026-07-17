@@ -1,0 +1,53 @@
+AUTOMAÇÃO DE CERTIFICADOS — FUNDESJ 1.2
+========================================
+
+VERSÃO OTIMIZADA
+- Não recarrega a página entre certificados.
+- Não espera uma pausa fixa após cada cadastro.
+- Não tira prints dos certificados cadastrados com sucesso.
+- Executa sem mostrar o navegador por padrão.
+
+1) EXTRAIA O ZIP
+   Não execute os arquivos diretamente de dentro do ZIP.
+
+2) INSTALE O PROJETO
+   Dê dois cliques em instalar.bat.
+
+3) VALIDE A PLANILHA
+   Dê dois cliques em validar-planilha.bat.
+   A validação sempre mostra todos os registros encontrados.
+
+4) TESTE SEM CADASTRAR
+   No arquivo .env:
+   DRY_RUN=true
+
+   Execute executar.bat.
+   O primeiro certificado será preenchido e cancelado.
+
+5) TESTE UM CADASTRO REAL
+   No arquivo .env:
+   DRY_RUN=false
+   LIMIT=1
+
+   Execute executar.bat e confira o resultado.
+
+6) CADASTRE TODOS
+   No arquivo .env:
+   DRY_RUN=false
+   LIMIT=0
+
+   Execute executar.bat.
+
+CONFIGURAÇÃO RÁPIDA PADRÃO
+HEADLESS=true
+FAST_MODE=true
+SAVE_ERROR_SCREENSHOTS=false
+DELAY_MS=0
+
+OBSERVAÇÕES
+- HEADLESS=true deixa o navegador invisível e mais rápido.
+- Para ver o navegador, use HEADLESS=false.
+- Nenhum print é salvo nos sucessos.
+- Para salvar print somente quando houver erro, use:
+  SAVE_ERROR_SCREENSHOTS=true
+- Não apague logs/processados.json durante uma execução em andamento.

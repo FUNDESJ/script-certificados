@@ -1,0 +1,22 @@
+{
+  "name": "automacao-certificados-fundesj",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Automação rápida de cadastro de certificados da Fundesj usando Google Planilhas e Playwright.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "validar": "node src/index.js --validar",
+    "reprocessar": "node src/index.js --reprocessar",
+    "instalar-navegador": "playwright install chromium"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "csv-parse": "latest",
+    "dotenv": "latest",
+    "playwright": "latest"
+  }
+}
